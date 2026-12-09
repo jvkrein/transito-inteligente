@@ -1,0 +1,57 @@
+{
+  "melhor": "Random Forest",
+  "criterio": "menor MAE na validação temporal",
+  "validacao": {
+    "Regressão Linear": {
+      "MAE": 371.12650712783125,
+      "RMSE": 533.7075923357294,
+      "R2": 0.7671692139558336
+    },
+    "Random Forest": {
+      "MAE": 144.61944392218186,
+      "RMSE": 254.58718146805072,
+      "R2": 0.9470206398989345
+    }
+  },
+  "teste": {
+    "Regressão Linear": {
+      "MAE": 376.49662814247785,
+      "RMSE": 539.9358750305585,
+      "R2": 0.7710612901000881
+    },
+    "Random Forest": {
+      "MAE": 146.7127931430191,
+      "RMSE": 240.60308857755885,
+      "R2": 0.9545391806807018
+    }
+  },
+  "cortes": {
+    "validacao_inicio": "2025-02-06 00:00:00",
+    "teste_inicio": "2025-07-20 00:00:00"
+  },
+  "contagens": {
+    "treino": 294528,
+    "ajuste": 294528,
+    "validacao": 62974,
+    "teste": 63360,
+    "excluidos_locais": 22
+  },
+  "periodo": {
+    "inicio": "2023-01-01 00:00:00",
+    "fim": "2025-12-31 23:00:00"
+  },
+  "locais": 16,
+  "anos": [
+    2023,
+    2024,
+    2025
+  ],
+  "sklearn": "1.8.0",
+  "random_forest": {
+    "arvores": 40,
+    "max_depth": 16,
+    "min_samples_leaf": 5
+  },
+  "limite_treino": 300000,
+  "limites_iguais": 0
+}
